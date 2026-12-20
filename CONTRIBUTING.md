@@ -1,4 +1,4 @@
-# Protocolo de cambios MANA
+# Protocolo de cambios ABAGÓ
 
 1. Trabajar en ramas `feature/*`, `fix/*` o `docs/*`, sin modificar directamente `main`.
 2. Documentar alcance, riesgos, pruebas y reversión en cada pull request.
